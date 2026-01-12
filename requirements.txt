@@ -1,0 +1,9 @@
+lisette
+pymupdf
+python-docx
+httpx
+selenium
+chromedriver-autoinstaller
+exa-py
+python-dotenv
+beautifulsoup4
